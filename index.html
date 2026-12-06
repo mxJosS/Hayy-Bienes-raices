@@ -5,18 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tarea 4 Unidad 3</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="carrousel2.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
   <header class="encabezado" id="inicio">
     <div class="ancho contenedor">
       <a href="#" class="logo">
-        <img src="images/logo.png" alt="Logo Hayy">
+        <img src="images/logo-white.png" alt="Logo Hayy">
       </a>
 
-      <nav class="menu">
+      <button class="boton_menu" id="boton_menu" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav class="menu" id="menu">
         <ul class="menu_lista">
-          <li><a href="#">Home <i class="fa-solid fa-chevron-down"></i></a></li>
+          <li><a href="#">Home</a></li>
           <li><a href="#">About</a></li>
           <li><a href="#">Service</a></li>
           <li><a href="#">Feature</a></li>
@@ -35,60 +41,90 @@
 
   <main>
     <section class="servicio ancho">
-      <div class="servicio_titulo">
+      <div>
         <p class="etiqueta">Our Service</p>
         <h2 class="titulo">We are Interested for Your</h2>
       </div>
-      <p class="servicio_texto">Properties designed for living, including single-family homes, condominiums, townhouses, duplexes, triplexes, vacation homes, and mobile homes. Buildings used for business purposes, including office buildings, retail shops, shopping centers, restaurants, and hotels/hospitality.</p>
+      <p class="servicio_texto">Properties designed for living, including single-family homes, condominiums, townhouses, duplexes, triplexes, vacation homes, and mobile homes.</p>
     </section>
 
     <section class="ancho">
-      <div class="carrusel">
-        <article class="tarjeta">
-          <img src="images/foto1.jpg" alt="Ilustración de casa en venta">
-          <div class="tarjeta_info">
-            <h4 class="tarjeta_titulo">Sold A Home Property</h4>
-            <p class="tarjeta_texto">It was popularised in the 1960s with the release of Letraset sheets.</p>
-            <a href="#" class="btn_leer">Read More</a>
+      <div id="carousel">
+        <div id="slide-container">
+          <div class="slide" data-slideindex="0">
+            <div class="tarjetas">
+              <article class="tarjeta">
+                <img src="images/foto1.jpg" alt="Casa en venta">
+                <h4>Sold A Home Property</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+              <article class="tarjeta">
+                <img src="images/foto2.jpg" alt="Clientes con su asesor">
+                <h4>Home Service and Sold</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+              <article class="tarjeta">
+                <img src="images/foto3.jpg" alt="Casa moderna">
+                <h4>Home Sold And Design</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+            </div>
           </div>
-        </article>
 
-        <article class="tarjeta">
-          <img src="images/foto2.jpg" alt="Clientes felices con su asesor">
-          <div class="tarjeta_info">
-            <h4 class="tarjeta_titulo">Home Service and Sold</h4>
-            <p class="tarjeta_texto">It was popularised in the 1960s with the release of Letraset sheets.</p>
-            <a href="#" class="btn_leer">Read More</a>
+          <div class="slide" data-slideindex="1">
+            <div class="tarjetas">
+              <article class="tarjeta">
+                <img src="images/foto3.jpg" alt="Casa moderna">
+                <h4>Home Sold And Design</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+              <article class="tarjeta">
+                <img src="images/foto1.jpg" alt="Casa en venta">
+                <h4>Sold A Home Property</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+              <article class="tarjeta">
+                <img src="images/foto2.jpg" alt="Clientes con su asesor">
+                <h4>Home Service and Sold</h4>
+                <p>It was popularised in the 1960s with the release of Letraset sheets.</p>
+                <a href="#" class="btn_leer">Read More</a>
+              </article>
+            </div>
           </div>
-        </article>
+        </div>
 
-        <article class="tarjeta">
-          <img src="images/foto3.jpg" alt="Casa moderna al atardecer">
-          <div class="tarjeta_info">
-            <h4 class="tarjeta_titulo">Home Sold And Design</h4>
-            <p class="tarjeta_texto">It was popularised in the 1960s with the release of Letraset sheets.</p>
-            <a href="#" class="btn_leer">Read More</a>
-          </div>
-        </article>
-      </div>
+        <div class="slide-buttons">
+          <a class="arrow" id="back-button">&lsaquo;</a>
+          <a class="arrow" id="forward-button">&rsaquo;</a>
+        </div>
 
-      <div class="puntos">
-        <span class="punto activo"></span>
-        <span class="punto"></span>
+        <div class="slide-indicators">
+          <div class="slide-indicator active"></div>
+          <div class="slide-indicator"></div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="pie">
-    <div class="ancho pie_datos">
-      <p>Jose Angel Espinosa Garcia</p>
-      <p>Desarrollo Frontend</p>
-      <p>9SB</p>
-    </div>
+    <p>Jose Angel Espinosa Garcia</p>
+    <p>Desarrollo Frontend</p>
+    <p>9SB</p>
   </footer>
 
-  <a href="#inicio" class="subir" aria-label="Subir">
-    <i class="fa-solid fa-arrow-up"></i>
-  </a>
+  <a href="#inicio" class="subir" aria-label="Subir"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="carrousel.js"></script>
+  <script>
+    $("#boton_menu").click(function () {
+      $("#menu").slideToggle();
+    });
+  </script>
 </body>
 </html>

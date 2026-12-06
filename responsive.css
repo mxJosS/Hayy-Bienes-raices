@@ -1,0 +1,50 @@
+
+/* odio el responsive :P */
+
+@media (max-width: 430px) {
+    .contenedor {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .boton_menu {
+        display: block;
+        border: none;
+        background: none;
+        color: var(--blanco);
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+    }
+
+    .menu_lista {
+        display: block;
+    }
+
+    .menu_lista li {
+        padding: 10px 0;
+        border-bottom: 1px dotted var(--blanco);
+    }
+
+    .acciones {
+        display: none;
+    }
+
+    .servicio {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo {
+        font-size: 28px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+}
